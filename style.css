@@ -1,0 +1,275 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#0d0d0d;
+    color:white;
+    padding:30px 20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+/* Header */
+
+header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+header h1{
+    font-size:3rem;
+    color:#00d4ff;
+    margin-bottom:10px;
+    text-shadow:0 0 15px rgba(0,212,255,.5);
+}
+
+header p{
+    color:#bdbdbd;
+    font-size:1.1rem;
+}
+
+/* Question Cards */
+
+.question-box{
+    background:#1a1a1a;
+    border:1px solid #333;
+    border-radius:20px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 0 20px rgba(0,212,255,.08);
+    transition:0.3s;
+}
+
+.question-box:hover{
+    transform:translateY(-4px);
+    box-shadow:0 0 25px rgba(0,212,255,.15);
+}
+
+.question{
+    font-size:20px;
+    font-weight:700;
+    margin-bottom:15px;
+    color:#ffffff;
+}
+
+/* Options */
+
+.option{
+    display:block;
+    padding:14px;
+    margin:10px 0;
+    border-radius:12px;
+    background:#242424;
+    border:1px solid #333;
+    cursor:pointer;
+    transition:0.3s;
+    color:white;
+}
+
+.option:hover{
+    background:#2f2f2f;
+    border-color:#00d4ff;
+    transform:translateX(5px);
+}
+
+.option input{
+    margin-right:10px;
+    cursor:pointer;
+}
+
+/* Buttons */
+
+button{
+    border:none;
+    padding:15px 30px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+#submitBtn{
+    display:block;
+    margin:25px auto;
+    background:#00d4ff;
+    color:black;
+}
+
+#submitBtn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px #00d4ff;
+}
+
+#restartBtn{
+    display:block;
+    margin:20px auto;
+    background:#ff9800;
+    color:white;
+}
+
+#restartBtn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 20px #ff9800;
+}
+
+/* Result Section */
+
+.result{
+    background:#1a1a1a;
+    border:1px solid #333;
+    border-radius:20px;
+    padding:30px;
+    margin-top:25px;
+    text-align:center;
+    color:white;
+    box-shadow:0 0 25px rgba(0,212,255,.1);
+}
+
+.result h2{
+    margin-bottom:15px;
+}
+
+.score{
+    font-size:3rem;
+    font-weight:bold;
+    color:#00d4ff;
+    margin:15px 0;
+}
+
+/* Progress Bar */
+
+.progress-bar{
+    width:100%;
+    height:12px;
+    background:#333;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:20px;
+}
+
+.progress-fill{
+    height:100%;
+    background:linear-gradient(to right,#00d4ff,#00ff88);
+    border-radius:20px;
+}
+
+/* Stats */
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:25px;
+}
+
+.stat-card{
+    background:#242424;
+    border:1px solid #333;
+    padding:20px;
+    border-radius:15px;
+    min-width:160px;
+}
+
+.stat-card h3{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.stat-card p{
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* Correct & Wrong Answers */
+
+.correct{
+    background:#1f4d2c !important;
+    border:2px solid #22c55e !important;
+    color:white !important;
+}
+
+.wrong{
+    background:#5b1c1c !important;
+    border:2px solid #ef4444 !important;
+    color:white !important;
+}
+
+/* Footer */
+
+.footer{
+    margin-top:70px;
+    padding:30px;
+    text-align:center;
+    border-top:1px solid #333;
+}
+
+.footer-content h3{
+    color:#00d4ff;
+    margin-bottom:10px;
+}
+
+.footer-content p{
+    color:#bdbdbd;
+}
+
+.social-links{
+    margin:20px 0;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.social-links a{
+    color:#00d4ff;
+    text-decoration:none;
+    padding:12px 18px;
+    border:1px solid #00d4ff;
+    border-radius:10px;
+    transition:0.3s;
+    font-weight:600;
+}
+
+.social-links a:hover{
+    background:#00d4ff;
+    color:black;
+    transform:translateY(-3px);
+}
+
+.copyright{
+    margin-top:15px;
+    font-size:14px;
+    color:#888;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .stats{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .stat-card{
+        width:90%;
+    }
+
+    button{
+        width:100%;
+    }
+}
